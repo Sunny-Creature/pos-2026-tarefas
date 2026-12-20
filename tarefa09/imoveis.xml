@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<imobiliária>
+  <imovel>
+    <descricao>Casa ampla com quintal e garagem.</descricao>
+    <proprietario>
+      <nome>Ana Souza</nome>
+      <email>ana.souza@example.com</email>
+      <telefone>(84) 99911-2233</telefone>
+      <telefone>(84) 3333-4455</telefone>
+    </proprietario>
+    <endereco>
+      <rua>Rua das Flores</rua>
+      <bairro>Centro</bairro>
+      <cidade>Macaíba</cidade>
+      <número>125</número>
+    </endereco>
+    <caracteristicas>
+      <tamanho>180.50</tamanho>
+      <numQuartos>3</numQuartos>
+      <numBanheiros>2</numBanheiros>
+    </caracteristicas>
+    <valor>R$ 450.000,00</valor>
+  </imovel>
+
+  <imovel>
+    <descricao>Apartamento próximo a escolas e supermercados.</descricao>
+    <proprietario>
+      <nome>Carlos Lima</nome>
+      <telefone>(84) 98822-3344</telefone>
+    </proprietario>
+    <endereco>
+      <rua>Avenida Principal</rua>
+      <bairro>Centro</bairro>
+      <cidade>Natal</cidade>
+      <número>780</número>
+    </endereco>
+    <caracteristicas>
+      <tamanho>72.00</tamanho>
+      <numQuartos>2</numQuartos>
+      <numBanheiros>1</numBanheiros>
+    </caracteristicas>
+    <valor>R$ 280.000,00</valor>
+  </imovel>
+
+  <imovel>
+    <descricao>Terreno plano em área residencial.</descricao>
+    <proprietario>
+      <nome>Mariana Costa</nome>
+      <email>mariana.costa@example.com</email>
+    </proprietario>
+    <endereco>
+      <rua>Rua Projetada</rua>
+      <bairro>Nova Esperança</bairro>
+      <cidade>Parnamirim</cidade>
+    </endereco>
+    <caracteristicas>
+      <tamanho>300.00</tamanho>
+      <numQuartos>0</numQuartos>
+      <numBanheiros>0</numBanheiros>
+    </caracteristicas>
+    <valor>R$ 150.000,00</valor>
+  </imovel>
+
+  <imovel>
+    <descricao>Casa duplex com varanda e área de serviço.</descricao>
+    <proprietario>
+      <nome>Roberto Alves</nome>
+      <telefone>(84) 97733-4455</telefone>
+      <email>roberto.alves@example.com</email>
+    </proprietario>
+    <endereco>
+      <rua>Rua do Sol</rua>
+      <bairro> Tirol</bairro>
+      <cidade>Natal</cidade>
+      <número>42</número>
+    </endereco>
+    <caracteristicas>
+      <tamanho>210.75</tamanho>
+      <numQuartos>4</numQuartos>
+      <numBanheiros>3</numBanheiros>
+    </caracteristicas>
+    <valor>R$ 620.000,00</valor>
+  </imovel>
+
+  <imovel>
+    <descricao>Kitnet mobiliada ideal para estudantes.</descricao>
+    <proprietario>
+      <nome>Fernanda Oliveira</nome>
+      <telefone>(84) 96644-5566</telefone>
+    </proprietario>
+    <endereco>
+      <rua>Travessa da Universidade</rua>
+      <bairro>Lagoa Nova</bairro>
+      <cidade>Natal</cidade>
+      <número>9</número>
+    </endereco>
+    <caracteristicas>
+      <tamanho>35.5</tamanho>
+      <numQuartos>1</numQuartos>
+      <numBanheiros>1</numBanheiros>
+    </caracteristicas>
+    <valor>R$ 175.000,00</valor>
+  </imovel>
+</imobiliária>
