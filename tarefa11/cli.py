@@ -35,7 +35,6 @@ if opcao == "1":
     for user in users[:10]:
         print(f"{user['id']} - {user['name']}")
 
-
 elif opcao == "2":
     user_id = int(input("Digite o ID do usuário desejado para mais informações: "))
 
@@ -55,9 +54,7 @@ elif opcao == "2":
 #     user_id = input("Digite o ID do usuário que deseja remover: ")
 #     response = requests.get(api_url+"/users/"+user_id)
 #     if response.status_code == 200:
-        
 
-        
 #     confirmar = input("Digite 'S' para confirmar a remoção do usuário: ")
 #     if confirmar == 'S':
 #         response = requests.delete(f"{api_url}/users/{user_id}/")

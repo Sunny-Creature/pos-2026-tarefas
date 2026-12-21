@@ -1,0 +1,118 @@
+{
+  "imoveis": [
+    {
+      "id": 1,
+      "descricao": "Casa ampla com quintal e garagem.",
+      "proprietario": {
+        "nome": "Ana Souza",
+        "email": "ana.souza@example.com",
+        "telefones": [
+          "(84) 99911-2233",
+          "(84) 3333-4455"
+        ]
+      },
+      "endereco": {
+        "rua": "Rua das Flores",
+        "bairro": "Centro",
+        "cidade": "Macaíba",
+        "numero": "125"
+      },
+      "caracteristicas": {
+        "tamanho_m2": "180.50",
+        "quartos": "3",
+        "banheiros": "2"
+      },
+      "valor": "R$ 450.000,00"
+    },
+    {
+      "id": 2,
+      "descricao": "Apartamento próximo a escolas e supermercados.",
+      "proprietario": {
+        "nome": "Carlos Lima",
+        "email": null,
+        "telefones": [
+          "(84) 98822-3344"
+        ]
+      },
+      "endereco": {
+        "rua": "Avenida Principal",
+        "bairro": "Centro",
+        "cidade": "Natal",
+        "numero": "780"
+      },
+      "caracteristicas": {
+        "tamanho_m2": "72.00",
+        "quartos": "2",
+        "banheiros": "1"
+      },
+      "valor": "R$ 280.000,00"
+    },
+    {
+      "id": 3,
+      "descricao": "Terreno plano em área residencial.",
+      "proprietario": {
+        "nome": "Mariana Costa",
+        "email": "mariana.costa@example.com",
+        "telefones": []
+      },
+      "endereco": {
+        "rua": "Rua Projetada",
+        "bairro": "Nova Esperança",
+        "cidade": "Parnamirim",
+        "numero": null
+      },
+      "caracteristicas": {
+        "tamanho_m2": "300.00",
+        "quartos": "0",
+        "banheiros": "0"
+      },
+      "valor": "R$ 150.000,00"
+    },
+    {
+      "id": 4,
+      "descricao": "Casa duplex com varanda e área de serviço.",
+      "proprietario": {
+        "nome": "Roberto Alves",
+        "email": "roberto.alves@example.com",
+        "telefones": [
+          "(84) 97733-4455"
+        ]
+      },
+      "endereco": {
+        "rua": "Rua do Sol",
+        "bairro": "Tirol",
+        "cidade": "Natal",
+        "numero": "42"
+      },
+      "caracteristicas": {
+        "tamanho_m2": "210.75",
+        "quartos": "4",
+        "banheiros": "3"
+      },
+      "valor": "R$ 620.000,00"
+    },
+    {
+      "id": 5,
+      "descricao": "Kitnet mobiliada ideal para estudantes.",
+      "proprietario": {
+        "nome": "Fernanda Oliveira",
+        "email": null,
+        "telefones": [
+          "(84) 96644-5566"
+        ]
+      },
+      "endereco": {
+        "rua": "Travessa da Universidade",
+        "bairro": "Lagoa Nova",
+        "cidade": "Natal",
+        "numero": "9"
+      },
+      "caracteristicas": {
+        "tamanho_m2": "35.5",
+        "quartos": "1",
+        "banheiros": "1"
+      },
+      "valor": "R$ 175.000,00"
+    }
+  ]
+}
